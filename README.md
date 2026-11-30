@@ -352,4 +352,4 @@ Laptop-price-analysis/
 ---
 
 ## Tác giả
-**Nguyễn Hưng Thành (BbiGOD)** — Business Data Analyst · Portfolio project
+**Nguyễn Hùng Thanh** — Business Data Analyst · Portfolio project
