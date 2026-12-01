@@ -1,0 +1,53 @@
+// Laptop Price Analysis — DAX Measures
+// Table name expected in Power BI: 'Laptop'
+// Create each item using Modeling > New measure.
+// Source: dbo.vw_Laptop_Analysis / laptop_analysis.csv
+
+Total Laptops =
+COUNTROWS('Laptop')
+
+Total Brands =
+DISTINCTCOUNT('Laptop'[Brand])
+
+Average Price (INR) =
+AVERAGE('Laptop'[Price_INR])
+
+Median Price (INR) =
+MEDIAN('Laptop'[Price_INR])
+
+Min Price (INR) =
+MIN('Laptop'[Price_INR])
+
+Max Price (INR) =
+MAX('Laptop'[Price_INR])
+
+Average Rating =
+AVERAGE('Laptop'[Rating])
+
+Rated Laptops =
+COUNT('Laptop'[Rating])
+
+Missing Ratings =
+[Total Laptops] - [Rated Laptops]
+
+Rating Coverage % =
+DIVIDE([Rated Laptops], [Total Laptops])
+
+GPU Type Share % =
+DIVIDE(
+    [Total Laptops],
+    CALCULATE(
+        [Total Laptops],
+        REMOVEFILTERS('Laptop'[GPU_Type])
+    )
+)
+
+// Optional calculated column for a human-readable slicer.
+Laptop Type =
+IF('Laptop'[Is_Gaming] = 1, "Gaming", "Non-gaming")
+
+// Formatting suggestions:
+// Average Price (INR), Median Price (INR), Min Price (INR), Max Price (INR): ₹#,##0
+// Rating Coverage %, GPU Type Share %: Percentage, 1 decimal place
+// Average Rating: 0.0
+// Counts: Whole number with thousands separator
