@@ -1,0 +1,15 @@
+{
+  "name": "Laptop Price Analysis — Navy Teal",
+  "dataColors": [
+    "#0F8B8D",
+    "#4D7EA8",
+    "#93B7D1",
+    "#F4A261",
+    "#17324D",
+    "#D96C5F",
+    "#64748B"
+  ],
+  "background": "#F4F7FA",
+  "foreground": "#17324D",
+  "tableAccent": "#0F8B8D"
+}
