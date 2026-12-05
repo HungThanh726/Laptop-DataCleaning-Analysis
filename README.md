@@ -3,7 +3,7 @@
 > Dự án Data Analyst · **Python (Pandas) → SQL Server → Power BI**
 > Trình bày theo framework tư duy bài toán: **Câu hỏi → Issue Tree (MECE) → Dữ liệu → Làm sạch → Phân tích theo từng nhánh → Insight → Hành động**.
 ---
-![Sales & Profit Performance](https://github.com/HungThanh726/SuperStore_BDA/blob/main/Sales%20%26%20Profit%20Performance.png)
+![Laptop_Analyst](laptop_picture.webp)
 ---
 
 ## 0. Kết luận trước (tóm tắt 30 giây)
